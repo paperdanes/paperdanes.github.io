@@ -50,8 +50,10 @@ for (let i = 0; i < testimonialsItem.length; i++) {
 }
 
 // add click event to modal close button
-modalCloseBtn.addEventListener("click", testimonialsModalFunc);
-overlay.addEventListener("click", testimonialsModalFunc);
+if (modalCloseBtn && overlay && modalContainer) {
+  modalCloseBtn.addEventListener("click", testimonialsModalFunc);
+  overlay.addEventListener("click", testimonialsModalFunc);
+}
 
 
 
@@ -61,7 +63,9 @@ const selectItems = document.querySelectorAll("[data-select-item]");
 const selectValue = document.querySelector("[data-selecct-value]");
 const filterBtn = document.querySelectorAll("[data-filter-btn]");
 
-select.addEventListener("click", function () { elementToggleFunc(this); });
+if (select) {
+  select.addEventListener("click", function () { elementToggleFunc(this); });
+}
 
 // add event in all select items
 for (let i = 0; i < selectItems.length; i++) {
@@ -121,19 +125,17 @@ const formInputs = document.querySelectorAll("[data-form-input]");
 const formBtn = document.querySelector("[data-form-btn]");
 
 // add event to all form input field
-for (let i = 0; i < formInputs.length; i++) {
-  formInputs[i].addEventListener("input", function () {
-
-    // check form validation
-    if (form.checkValidity()) {
-      formBtn.removeAttribute("disabled");
-    } else {
-      formBtn.setAttribute("disabled", "");
-    }
-
-  });
+if (form && formBtn && formInputs.length) {
+  for (let i = 0; i < formInputs.length; i++) {
+    formInputs[i].addEventListener("input", function () {
+      if (form.checkValidity()) {
+        formBtn.removeAttribute("disabled");
+      } else {
+        formBtn.setAttribute("disabled", "");
+      }
+    });
+  }
 }
-
 
 
 // page navigation variables
@@ -173,27 +175,41 @@ const projectModalText = document.querySelector("[data-project-modal-text]");
 const projectModalLink = document.querySelector("[data-project-modal-link]");
 const projectModalVideoLink = document.querySelector("[data-project-modal-video-link]");
 
-const toggleProjectModal = function () {
-  projectModalContainer.classList.toggle("active");
-  projectModalOverlay.classList.toggle("active");
+const openProjectModal = function () {
+  projectModalContainer.classList.add("active");
+  projectModalOverlay.classList.add("active");
 };
 
-if (projectCards.length && projectModalContainer) {
+const closeProjectModal = function () {
+  projectModalContainer.classList.remove("active");
+  projectModalOverlay.classList.remove("active");
+};
+
+if (
+  projectCards.length &&
+  projectModalContainer &&
+  projectModalOverlay &&
+  projectModalCloseBtn &&
+  projectModalImg &&
+  projectModalTitle &&
+  projectModalCategory &&
+  projectModalText &&
+  projectModalLink
+) {
   for (let i = 0; i < projectCards.length; i++) {
     projectCards[i].addEventListener("click", function (event) {
       event.preventDefault();
 
       const projectImg = this.querySelector("[data-project-img]");
 
-      projectModalImg.src = projectImg.src;
-      projectModalImg.alt = projectImg.alt;
+      if (projectImg) {
+        projectModalImg.src = projectImg.src;
+        projectModalImg.alt = projectImg.alt;
+      }
 
-      projectModalTitle.innerHTML = this.dataset.projectTitle;
-      projectModalCategory.innerHTML = this.dataset.projectCategory;
-
-      projectModalText.innerHTML = `
-        <p>${this.dataset.projectDesc}</p>
-      `;
+      projectModalTitle.innerHTML = this.dataset.projectTitle || "Project";
+      projectModalCategory.innerHTML = this.dataset.projectCategory || "";
+      projectModalText.innerHTML = `<p>${this.dataset.projectDesc || ""}</p>`;
 
       if (this.dataset.projectLink && this.dataset.projectLink !== "#") {
         projectModalLink.href = this.dataset.projectLink;
@@ -202,21 +218,22 @@ if (projectCards.length && projectModalContainer) {
         projectModalLink.style.display = "none";
       }
 
-      if (this.dataset.projectVideo && this.dataset.projectVideo !== "#") {
-        projectModalVideoLink.href = this.dataset.projectVideo;
-        projectModalVideoLink.style.display = "inline-flex";
-      } else {
-        projectModalVideoLink.style.display = "none";
+      if (projectModalVideoLink) {
+        if (this.dataset.projectVideo && this.dataset.projectVideo !== "#") {
+          projectModalVideoLink.href = this.dataset.projectVideo;
+          projectModalVideoLink.style.display = "inline-flex";
+        } else {
+          projectModalVideoLink.style.display = "none";
+        }
       }
 
-      toggleProjectModal();
+      openProjectModal();
     });
   }
 
-  projectModalCloseBtn.addEventListener("click", toggleProjectModal);
-  projectModalOverlay.addEventListener("click", toggleProjectModal);
+  projectModalCloseBtn.addEventListener("click", closeProjectModal);
+  projectModalOverlay.addEventListener("click", closeProjectModal);
 }
-
 
 
 // ================= Image Preview Modal =================
@@ -245,7 +262,11 @@ if (imagePreviewTrigger && imagePreviewContainer) {
 }
 
 document.addEventListener("keydown", function (event) {
-  if (event.key === "Escape" && imagePreviewContainer.classList.contains("active")) {
+  if (
+    event.key === "Escape" &&
+    imagePreviewContainer &&
+    imagePreviewContainer.classList.contains("active")
+  ) {
     closeImagePreview();
   }
 });

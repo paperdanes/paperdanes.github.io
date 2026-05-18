@@ -74,7 +74,7 @@
    */
 
   /* font-family */
---ff-poppins: Arial, "Noto Serif SC", serif;
+--ff-poppins: Arial, "Noto Serif SC","Source Han Serif SC", "Source Han Serif CN",serif;
 
   /* font-size */
   --fs-1: 24px;
@@ -2003,4 +2003,24 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 .image-preview-close:hover {
   color: var(--orange-yellow-crayola);
+}
+
+/* ========== About Link Color Fix ========== */
+
+.about .service-item-title a,
+.about .service-item-title a:link,
+.about .service-item-title a:visited,
+.about .service-item-title a:active,
+.about .service-title-link,
+.about .service-title-link:link,
+.about .service-title-link:visited,
+.about .service-title-link:active {
+  color: var(--white-2) !important;
+  text-decoration: none !important;
+}
+
+.about .service-item-title a:hover,
+.about .service-title-link:hover {
+  color: var(--orange-yellow-crayola) !important;
+  text-decoration: none !important;
 }
