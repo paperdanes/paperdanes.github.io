@@ -321,7 +321,7 @@ main {
   transition: var(--transition-2);
 }
 
-.sidebar.active { max-height: 405px; }
+.sidebar.active { max-height: 460px; }
 
 .sidebar-info {
   position: relative;
@@ -2023,4 +2023,61 @@ textarea.form-input::-webkit-resizer { display: none; }
 .about .service-title-link:hover {
   color: var(--orange-yellow-crayola) !important;
   text-decoration: none !important;
+}
+
+/* ========== Sidebar Height Fix ========== */
+
+.sidebar.active {
+  max-height: 620px;
+}
+
+@media (min-width: 580px) {
+  .sidebar.active {
+    max-height: 720px;
+  }
+}
+
+/* ========== Social QR Modal ========== */
+
+.social-modal {
+  display: block !important;
+  width: min(360px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  padding: 24px;
+  text-align: center;
+}
+
+.social-modal-content {
+  width: 100%;
+}
+
+.social-modal .modal-title {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.social-qr-box {
+  width: min(240px, 70vw);
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--white-2);
+}
+
+.social-qr-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+@media (min-width: 580px) {
+  .social-modal {
+    width: 360px;
+  }
+
+  .social-qr-box {
+    width: 260px;
+  }
 }

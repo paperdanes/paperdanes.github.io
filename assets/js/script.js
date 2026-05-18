@@ -270,3 +270,48 @@ document.addEventListener("keydown", function (event) {
     closeImagePreview();
   }
 });
+
+
+// ================= Social QR Modal =================
+
+const socialCards = document.querySelectorAll("[data-social-card]");
+const socialModalContainer = document.querySelector("[data-social-modal-container]");
+const socialModalOverlay = document.querySelector("[data-social-modal-overlay]");
+const socialModalCloseBtn = document.querySelector("[data-social-modal-close-btn]");
+
+const socialModalTitle = document.querySelector("[data-social-modal-title]");
+const socialModalImg = document.querySelector("[data-social-modal-img]");
+
+const openSocialModal = function () {
+  socialModalContainer.classList.add("active");
+  socialModalOverlay.classList.add("active");
+};
+
+const closeSocialModal = function () {
+  socialModalContainer.classList.remove("active");
+  socialModalOverlay.classList.remove("active");
+};
+
+if (
+  socialCards.length &&
+  socialModalContainer &&
+  socialModalOverlay &&
+  socialModalCloseBtn &&
+  socialModalTitle &&
+  socialModalImg
+) {
+  for (let i = 0; i < socialCards.length; i++) {
+    socialCards[i].addEventListener("click", function (event) {
+      event.preventDefault();
+
+      socialModalTitle.innerHTML = this.dataset.socialTitle || "";
+      socialModalImg.src = this.dataset.socialImg || "";
+      socialModalImg.alt = this.dataset.socialTitle || "QR Code";
+
+      openSocialModal();
+    });
+  }
+
+  socialModalCloseBtn.addEventListener("click", closeSocialModal);
+  socialModalOverlay.addEventListener("click", closeSocialModal);
+}

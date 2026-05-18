@@ -137,23 +137,39 @@
 
         <ul class="social-list">
 
-          <!-- 微信：点击后打开微信二维码 -->
+          <!-- 微信：点击弹出二维码卡片 -->
           <li class="social-item">
-            <a href="./assets/images/wechat-qr.jpg" target="_blank" class="social-link" title="微信">
+            <a href="#"
+               class="social-link"
+               title="微信"
+               data-social-card
+               data-social-title="微信"
+               data-social-text="扫码添加我的微信"
+               data-social-img="./assets/images/wechat-qr.jpg">
               <ion-icon name="logo-wechat"></ion-icon>
             </a>
           </li>
         
-          <!-- QQ：点击后打开 QQ 二维码 -->
+          <!-- QQ：点击弹出二维码卡片 -->
           <li class="social-item">
-            <a href="./assets/images/qq-qr.jpg" target="_blank" class="social-link" title="QQ">
+            <a href="#"
+               class="social-link"
+               title="QQ"
+               data-social-card
+               data-social-title="QQ"
+               data-social-text="扫码添加我的 QQ"
+               data-social-img="./assets/images/qq-qr.jpg">
               <span style="font-size: 13px; font-weight: 600;">QQ</span>
             </a>
           </li>
         
-          <!-- GitHub：点击后跳转到你的 GitHub 主页 -->
+          <!-- GitHub：直接跳转 -->
           <li class="social-item">
-            <a href="https://github.com/paperdanes" target="_blank" class="social-link" title="GitHub">
+            <a href="https://github.com/paperdanes"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-link"
+               title="GitHub">
               <ion-icon name="logo-github"></ion-icon>
             </a>
           </li>
@@ -715,6 +731,37 @@
     </div>
 
   </main>
+
+<!--
+  - social qr modal
+-->
+
+<div class="modal-container" data-social-modal-container>
+
+  <div class="overlay" data-social-modal-overlay></div>
+
+  <section class="testimonials-modal social-modal">
+
+    <button class="modal-close-btn" data-social-modal-close-btn>
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+
+    <div class="modal-content social-modal-content">
+
+      <h4 class="h3 modal-title" data-social-modal-title>微信</h4>
+
+      <figure class="social-qr-box">
+        <img
+          src="./assets/images/wechat-qr.jpg"
+          alt="QR Code"
+          data-social-modal-img>
+      </figure>
+
+    </div>
+
+  </section>
+
+</div>
 
 
 <!--
