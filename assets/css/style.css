@@ -74,7 +74,7 @@
    */
 
   /* font-family */
-  --ff-poppins: 'Poppins', sans-serif;
+--ff-poppins: Arial, "Noto Serif SC", serif;
 
   /* font-size */
   --fs-1: 24px;
@@ -1879,4 +1879,128 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .timeline-text { max-width: 700px; }
 
+}
+
+.service-item-title a,
+.service-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.service-item-title a:visited,
+.service-title-link:visited {
+  color: inherit;
+}
+
+.service-item-title a:hover,
+.service-title-link:hover {
+  color: var(--orange-yellow-crayola);
+  text-decoration: none;
+}
+
+
+
+/* ========== Project Modal Custom Style ========== */
+
+.project-modal-category {
+  color: var(--orange-yellow-crayola);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-500);
+  margin-bottom: 12px;
+}
+
+.project-modal-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: var(--orange-yellow-crayola);
+  background: var(--border-gradient-onyx);
+  text-decoration: none;
+  font-size: var(--fs-6);
+  font-weight: var(--fw-500);
+}
+
+.project-modal-link:hover {
+  color: var(--white-2);
+}
+
+.project-item a {
+  cursor: pointer;
+}
+
+.project-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.project-modal-actions .project-modal-link {
+  margin-top: 0;
+}
+
+.project-video-link {
+  color: var(--white-2);
+}
+
+
+/* ========== Image Preview Modal ========== */
+
+.project-modal-img-box {
+  cursor: zoom-in;
+}
+
+.image-preview-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.image-preview-container.active {
+  display: flex;
+}
+
+.image-preview-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.image-preview-img {
+  position: relative;
+  z-index: 2;
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.image-preview-close {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 3;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--onyx);
+  color: var(--white-2);
+  font-size: 24px;
+  border: 1px solid var(--jet);
+  cursor: pointer;
+}
+
+.image-preview-close:hover {
+  color: var(--orange-yellow-crayola);
 }

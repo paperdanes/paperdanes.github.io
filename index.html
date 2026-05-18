@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <title>lidan</title>
 
   <!--
     - favicon
@@ -16,13 +16,6 @@
     - custom css link
   -->
   <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -46,9 +39,9 @@
         </figure>
 
         <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
+          <h1 class="name" title="Richard hanrick">李 旦</h1>
 
-          <p class="title">Web developer</p>
+          <p class="title">重庆大学 在读博士研究生</p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
@@ -74,37 +67,49 @@
             <div class="contact-info">
               <p class="contact-title">Email</p>
 
-              <a href="mailto:richard@example.com" class="contact-link">richard@example.com</a>
+              <a href="mailto:cqu_lidan@stu.cqu.edu.cn" class="contact-link">cqu_lidan@stu.cqu.edu.cn</a>
             </div>
-
-          </li>
 
           <li class="contact-item">
 
             <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
+              <ion-icon name="school-outline"></ion-icon>
             </div>
-
+          
             <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
+              <p class="contact-title">College</p>
+            
+              <address>重庆大学</address>
             </div>
-
+          
           </li>
 
           <li class="contact-item">
+          
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+          
+            <div class="contact-info">
+              <p class="contact-title">PROFESSIONAL</p>
+            
+              <address>仪器科学与技术</address>
+            </div>
+          
+          </li>
 
+          <li class="contact-item">
+          
             <div class="icon-box">
               <ion-icon name="calendar-outline"></ion-icon>
             </div>
-
+          
             <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">June 23, 1982</time>
+              <p class="contact-title">BIRTHDAY</p>
+            
+              <time datetime="YYYY-MM-DD">2002年6月</time>
             </div>
-
+          
           </li>
 
           <li class="contact-item">
@@ -114,9 +119,9 @@
             </div>
 
             <div class="contact-info">
-              <p class="contact-title">Location</p>
+              <p class="contact-title">地址</p>
 
-              <address>Sacramento, California, USA</address>
+              <address>Chongqing, China</address>
             </div>
 
           </li>
@@ -127,33 +132,32 @@
 
         <ul class="social-list">
 
+          <!-- 微信：点击后打开微信二维码 -->
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="./assets/images/wechat-qr.jpg" target="_blank" class="social-link" title="微信">
+              <ion-icon name="logo-wechat"></ion-icon>
             </a>
           </li>
-
+        
+          <!-- QQ：点击后打开 QQ 二维码 -->
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
+            <a href="./assets/images/qq-qr.jpg" target="_blank" class="social-link" title="QQ">
+              <span style="font-size: 13px; font-weight: 600;">QQ</span>
             </a>
           </li>
-
+        
+          <!-- GitHub：点击后跳转到你的 GitHub 主页 -->
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://github.com/paperdanes" target="_blank" class="social-link" title="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
             </a>
           </li>
-
+        
         </ul>
 
       </div>
 
     </aside>
-
-
-
-
 
     <!--
       - #main-content
@@ -181,20 +185,9 @@
             <button class="navbar-link" data-nav-link>Portfolio</button>
           </li>
 
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
         </ul>
 
       </nav>
-
-
-
 
 
       <!--
@@ -204,22 +197,17 @@
       <article class="about  active" data-page="about">
 
         <header>
-          <h2 class="h2 article-title">About me</h2>
+          <h2 class="h2 article-title">About Me</h2>
         </header>
 
-        <section class="about-text">
+        <section class="about-text" style="text-indent: 2em;">
           <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
+            我是李旦,重庆大学仪器科学与技术专业的在读博士研究生,目前专注于GNSS-R的研究。
+            同时,自身也是AI大模型垂类开发者、Agent应用开发者,喜欢探索未知领域、挑战自我、并尝试创造有价值的东西。
           </p>
 
           <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way. I created web design for many famous brand companies.
+            座右铭：“一笑千金英气！”
           </p>
         </section>
 
@@ -237,175 +225,75 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
+                <img src="./assets/images/icon-design.svg" alt="GNSS-IR icon" width="40">
               </div>
-
+            
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
-
+                <h4 class="h4 service-item-title">GNSS-IR 反演</h4>
+              
                 <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
+                  聚焦 GNSS-IR / GNSS-R 环境参数反演，围绕 SNR 弧段筛选、信号重建、多卫星融合等方面开展研究。
                 </p>
               </div>
-
+            
             </li>
 
             <li class="service-item">
-
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+                <img src="./assets/images/icon-dev.svg" alt="large language model icon" width="40">
               </div>
-
+            
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
+                <h4 class="h4 service-item-title">
+                  <a href="https://github.com/paperdanes/Xinyue_V1.5" class="service-title-link">大模型垂类开发</a>
+                </h4>
+              
                 <p class="service-item-text">
-                  High-quality development of sites at the professional level.
+                  面向心理咨询场景,针对心理疗愈、情绪监测开展项目尝试探索。
                 </p>
               </div>
-
+            
             </li>
 
             <li class="service-item">
-
+            
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+                <img src="./assets/images/icon-app.svg" alt="agent development icon" width="40">
               </div>
-
+            
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
-
+                <h4 class="h4 service-item-title">
+                  <a href="https://github.com/paperdanes/Indusitry_involution_Agent" class="service-title-link">Agent 应用开发</a>
+                </h4>
+              
                 <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
+                  关注基于大模型的智能体应用开发，包括工具调用、任务规划、多轮交互、自动化流程编排以及面向实际业务场景的智能助手设计。
                 </p>
               </div>
-
+            
             </li>
 
             <li class="service-item">
-
+            
               <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+                <img src="./assets/images/icon-photo.svg" alt="industrial defect detection icon" width="40">
               </div>
-
+            
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
-
+                <h4 class="h4 service-item-title">
+                  <a href="https://github.com/paperdanes/Defect_etection_in_Chemical_Fiber_Cake" class="service-title-link">工业缺陷检测</a>
+                </h4>
+              
                 <p class="service-item-text">
-                  I make high-quality photos of any category at a professional level.
+                  基于计算机视觉和深度学习方法，开展工业表面缺陷检测、目标识别、图像分割与智能质检相关算法应用。
                 </p>
               </div>
-
+            
             </li>
 
           </ul>
 
         </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
 
         <!--
           - testimonials modal
@@ -437,11 +325,7 @@
 
               <div data-modal-text>
                 <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                  XXXXXXXXXXXXXXXXXXXXXXXX
                 </p>
               </div>
 
@@ -451,62 +335,7 @@
 
         </div>
 
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Clients</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
       </article>
-
-
-
-
 
       <!--
         - #RESUME
@@ -532,41 +361,27 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">University school of the arts</h4>
+              <h4 class="h4 timeline-item-title">重庆大学  仪器科学与技术  博士（直博在读）</h4>
 
-              <span>2007 — 2008</span>
+              <span>2025 — 2030</span>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                <strong>GPA：</strong> XXXX/XXX(Xx/XX) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XXXXX<br>
+                <strong>主修课程：</strong>  XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
               </p>
+
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">New york academy of art</h4>
+              <h4 class="h4 timeline-item-title">中北大学  智能感知工程   本科</h4>
 
-              <span>2006 — 2007</span>
-
-              <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">High school of art and design</h4>
-
-              <span>2002 — 2004</span>
+              <span>2021 — 2025</span>
 
               <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
+                <strong>GPA：</strong> 4.06/5.0(1/45) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;专业排名第一<br>
+                <strong>主修课程：</strong>  Python 语言程序设计 100、数据结构与算法分析 90、误差理论与数据处理 95、视觉感知与图像处理 99、人工智能导论 95、智能控制理论 90 等
               </p>
 
             </li>
@@ -589,42 +404,25 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Creative director</h4>
+              <h4 class="h4 timeline-item-title">XXX有限公司  研发工程师</h4>
 
-              <span>2015 — Present</span>
+              <span>2023 — 2023</span>
 
               <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
+                开展基于计算机视觉和深度学习方法的工业表面缺陷检测、目标识别、图像分割与智能质检相关算法研发。
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Art director</h4>
+              <h4 class="h4 timeline-item-title">XXX有限公司  研发工程师</h4>
 
               <span>2013 — 2015</span>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                开展基于计算机视觉和深度学习方法的工业表面缺陷检测、目标识别、图像分割与智能质检相关算法研发。
               </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2010 — 2013</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
               </p>
 
             </li>
@@ -642,7 +440,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
+                <h5 class="h5">pytorch框架及深度学习</h5>
                 <data value="80">80%</data>
               </div>
 
@@ -655,12 +453,12 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
+                <h5 class="h5">大语言模型微调、RAG框架及部署</h5>
+                <data value="60">60%</data>
               </div>
 
               <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
+                <div class="skill-progress-fill" style="width: 60%;"></div>
               </div>
 
             </li>
@@ -668,20 +466,7 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
+                <h5 class="h5">Agent开发及工作流搭建</h5>
                 <data value="50">50%</data>
               </div>
 
@@ -691,489 +476,236 @@
 
             </li>
 
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">复杂环境下目标检测、工业缺陷监测等</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
           </ul>
 
         </section>
 
       </article>
 
-
-
-
-
       <!--
-        - #PORTFOLIO
+        - #Collection of works
       -->
 
+      <!--
+  - #Collection of works
+-->
+
       <article class="portfolio" data-page="portfolio">
-
+      
         <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+          <h2 class="h2 article-title">Collection of works</h2>
         </header>
-
+      
         <section class="projects">
-
+        
           <ul class="filter-list">
-
+          
             <li class="filter-item">
               <button class="active" data-filter-btn>All</button>
             </li>
-
+          
             <li class="filter-item">
-              <button data-filter-btn>Web design</button>
+              <button data-filter-btn>LLM</button>
             </li>
-
+          
             <li class="filter-item">
-              <button data-filter-btn>Applications</button>
+              <button data-filter-btn>Agent</button>
             </li>
-
+          
             <li class="filter-item">
-              <button data-filter-btn>Web development</button>
+              <button data-filter-btn>CV</button>
             </li>
-
+          
           </ul>
-
+        
           <div class="filter-select-box">
-
+          
             <button class="filter-select" data-select>
-
+            
               <div class="select-value" data-selecct-value>Select category</div>
-
+            
               <div class="select-icon">
                 <ion-icon name="chevron-down"></ion-icon>
               </div>
-
+            
             </button>
-
+          
             <ul class="select-list">
-
+            
               <li class="select-item">
                 <button data-select-item>All</button>
               </li>
-
+            
               <li class="select-item">
-                <button data-select-item>Web design</button>
+                <button data-select-item>LLM</button>
               </li>
-
+            
               <li class="select-item">
-                <button data-select-item>Applications</button>
+                <button data-select-item>Agent</button>
               </li>
-
+            
               <li class="select-item">
-                <button data-select-item>Web development</button>
+                <button data-select-item>CV</button>
               </li>
-
+            
             </ul>
-
+          
           </div>
-
+        
           <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+          
+            <!-- LLM 项目 -->
+            <li class="project-item active" data-filter-item data-category="llm">
+              <a href="#"
+                 data-project-card
+                 data-project-title="Xinyue V1.5：心理咨询垂类大模型"
+                 data-project-category="LLM"
+                 data-project-link="https://github.com/paperdanes/Xinyue_V1.5"
+                 data-project-desc="面向心理咨询与情绪疗愈场景，探索大语言模型在心理支持、情绪监测、对话生成与垂类知识增强中的应用。项目重点包括领域数据整理、提示词设计、模型能力适配与交互体验优化。">
+            
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                
+                  <!-- 后面可以替换成你自己的项目图片 -->
+                  <img src="./assets/images/project-llm1.png" alt="Xinyue V1.5" loading="lazy" data-project-img>
                 </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
+              
+                <h3 class="project-title">Xinyue V1.5</h3>
+              
+                <p class="project-category">LLM</p>
+              
               </a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+          
+            <!-- Agent 项目 -->
+            <li class="project-item active" data-filter-item data-category="agent">
+              <a href="#"
+                 data-project-card
+                 data-project-title="Industry Involution Agent：行业分析智能体"
+                 data-project-category="Agent"
+                 data-project-link="https://github.com/paperdanes/Indusitry_involution_Agent"
+                 data-project-desc="基于大语言模型构建面向行业分析与信息整理的智能体应用，关注工具调用、任务规划、多轮交互、自动化流程编排与行业信息聚合。">
+            
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                
+                  <!-- 后面可以替换成你自己的项目图片 -->
+                  <img src="./assets/images/project-agent1.png" alt="Industry Involution Agent" loading="lazy" data-project-img>
                 </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
+              
+                <h3 class="project-title">Industry Involution Agent</h3>
+              
+                <p class="project-category">Agent</p>
+              
               </a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
+          
+            <!-- CV 项目 -->
+            <li class="project-item active" data-filter-item data-category="cv">
+              <a href="#"
+                 data-project-card
+                 data-project-title="Chemical Fiber Cake Defect Detection"
+                 data-project-category="CV"
+                 data-project-link="https://github.com/paperdanes/Defect_etection_in_Chemical_Fiber_Cake"
+                 data-project-video="https://www.bilibili.com/video/BV1HF2sBpEoN/"
+                 data-project-desc="面向工业化纤丝饼缺陷检测任务，基于计算机视觉与深度学习方法开展工业表面缺陷识别、目标检测、图像分割与智能质检相关算法应用。">
+            
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                
+                  <!-- 后面可以替换成你自己的项目图片 -->
+                  <img src="./assets/images/project-cv1.png" alt="Chemical Fiber Cake Defect Detection" loading="lazy" data-project-img>
                 </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
+              
+                <h3 class="project-title">Defect Detection</h3>
+              
+                <p class="project-category">CV</p>
+              
               </a>
             </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
+          
           </ul>
-
+        
         </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
+      
+        <!--
+          - project modal
+        -->
+      
+        <div class="modal-container" data-project-modal-container>
+        
+          <div class="overlay" data-project-modal-overlay></div>
+        
+          <section class="testimonials-modal project-modal">
+          
+            <button class="modal-close-btn" data-project-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
             </button>
+          
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img
+                    src="./assets/images/project-agent1.png"
+                    alt="Project image"
+                    width="120"
+                    data-project-modal-img
+                    data-image-preview-trigger>
+              </figure>
+            
+              <img src="./assets/images/icon-quote.svg" alt="project icon">
+            </div>
+          
+            <div class="modal-content">
+            
+              <h4 class="h3 modal-title" data-project-modal-title>Project Title</h4>
+            
+              <p class="project-modal-category" data-project-modal-category>Project Category</p>
+            
+              <div data-project-modal-text>
+                <p>Project description.</p>
+              </div>
+            
+              <a href="#"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="project-modal-link"
+                 data-project-modal-link>
+                GitHub 地址
+              </a>
 
-          </form>
-
-        </section>
-
+              <a href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-modal-link project-video-link"
+                data-project-modal-video-link>
+                演示视频
+              </a>
+            
+            </div>
+          
+          </section>
+        
+        </div>
+      
       </article>
 
     </div>
@@ -1181,6 +713,21 @@
   </main>
 
 
+<!--
+  - image preview modal
+-->
+
+<div class="image-preview-container" data-image-preview-container>
+
+  <div class="image-preview-overlay" data-image-preview-overlay></div>
+
+  <button class="image-preview-close" data-image-preview-close>
+    <ion-icon name="close-outline"></ion-icon>
+  </button>
+
+  <img src="" alt="Preview image" class="image-preview-img" data-image-preview-img>
+
+</div>
 
 
 

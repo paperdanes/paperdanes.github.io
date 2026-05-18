@@ -157,3 +157,95 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+
+// ================= Project Modal =================
+
+const projectCards = document.querySelectorAll("[data-project-card]");
+const projectModalContainer = document.querySelector("[data-project-modal-container]");
+const projectModalOverlay = document.querySelector("[data-project-modal-overlay]");
+const projectModalCloseBtn = document.querySelector("[data-project-modal-close-btn]");
+
+const projectModalImg = document.querySelector("[data-project-modal-img]");
+const projectModalTitle = document.querySelector("[data-project-modal-title]");
+const projectModalCategory = document.querySelector("[data-project-modal-category]");
+const projectModalText = document.querySelector("[data-project-modal-text]");
+const projectModalLink = document.querySelector("[data-project-modal-link]");
+const projectModalVideoLink = document.querySelector("[data-project-modal-video-link]");
+
+const toggleProjectModal = function () {
+  projectModalContainer.classList.toggle("active");
+  projectModalOverlay.classList.toggle("active");
+};
+
+if (projectCards.length && projectModalContainer) {
+  for (let i = 0; i < projectCards.length; i++) {
+    projectCards[i].addEventListener("click", function (event) {
+      event.preventDefault();
+
+      const projectImg = this.querySelector("[data-project-img]");
+
+      projectModalImg.src = projectImg.src;
+      projectModalImg.alt = projectImg.alt;
+
+      projectModalTitle.innerHTML = this.dataset.projectTitle;
+      projectModalCategory.innerHTML = this.dataset.projectCategory;
+
+      projectModalText.innerHTML = `
+        <p>${this.dataset.projectDesc}</p>
+      `;
+
+      if (this.dataset.projectLink && this.dataset.projectLink !== "#") {
+        projectModalLink.href = this.dataset.projectLink;
+        projectModalLink.style.display = "inline-flex";
+      } else {
+        projectModalLink.style.display = "none";
+      }
+
+      if (this.dataset.projectVideo && this.dataset.projectVideo !== "#") {
+        projectModalVideoLink.href = this.dataset.projectVideo;
+        projectModalVideoLink.style.display = "inline-flex";
+      } else {
+        projectModalVideoLink.style.display = "none";
+      }
+
+      toggleProjectModal();
+    });
+  }
+
+  projectModalCloseBtn.addEventListener("click", toggleProjectModal);
+  projectModalOverlay.addEventListener("click", toggleProjectModal);
+}
+
+
+
+// ================= Image Preview Modal =================
+
+const imagePreviewTrigger = document.querySelector("[data-image-preview-trigger]");
+const imagePreviewContainer = document.querySelector("[data-image-preview-container]");
+const imagePreviewOverlay = document.querySelector("[data-image-preview-overlay]");
+const imagePreviewClose = document.querySelector("[data-image-preview-close]");
+const imagePreviewImg = document.querySelector("[data-image-preview-img]");
+
+const openImagePreview = function () {
+  imagePreviewImg.src = imagePreviewTrigger.src;
+  imagePreviewImg.alt = imagePreviewTrigger.alt;
+  imagePreviewContainer.classList.add("active");
+};
+
+const closeImagePreview = function () {
+  imagePreviewContainer.classList.remove("active");
+  imagePreviewImg.src = "";
+};
+
+if (imagePreviewTrigger && imagePreviewContainer) {
+  imagePreviewTrigger.addEventListener("click", openImagePreview);
+  imagePreviewOverlay.addEventListener("click", closeImagePreview);
+  imagePreviewClose.addEventListener("click", closeImagePreview);
+}
+
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" && imagePreviewContainer.classList.contains("active")) {
+    closeImagePreview();
+  }
+});
